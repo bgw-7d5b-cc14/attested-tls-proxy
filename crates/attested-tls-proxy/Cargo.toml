@@ -14,7 +14,6 @@ tokio = { workspace = true, features = ["full"] }
 tokio-rustls = { workspace = true, features = ["aws_lc_rs"] }
 thiserror.workspace = true
 clap.workspace = true
-rustls-pemfile.workspace = true
 anyhow.workspace = true
 pem-rfc7468 = { version = "0.7.0", features = ["std"] }
 hyper = { workspace = true, features = ["server", "http2"] }
@@ -23,7 +22,7 @@ hyper-util = { workspace = true, features = ["tokio"] }
 http-body-util.workspace = true
 bytes.workspace = true
 http.workspace = true
-chrono = { version = "0.4.45", default-features = false, features = ["std"] }
+time = { version = "0.3.47", features = ["formatting", "macros", "parsing"] }
 serde_json.workspace = true
 hex = "0.4.3"
 serde = "1.0.228"
@@ -35,7 +34,7 @@ tracing-subscriber.workspace = true
 axum = "0.8.8"
 tower-http = { version = "0.6.7", features = ["fs"] }
 pin-project-lite = "0.2.16"
-pccs = { git = "https://github.com/flashbots/attested-tls", rev = "851f5ccf0b5057eb2b947f25dc8a286599adca8b" }
+pccs = { git = "https://github.com/flashbots/attested-tls", rev = "3ca62c162a630e2cea02dbae1e29765a9a1421e5" }
 
 [dev-dependencies]
 tokio = { workspace = true, features = ["test-util"] }
